@@ -9,23 +9,23 @@ https://www.gob.mx/salud/documentos/datos-abiertos-152127
 **Mapa**: mapa publicado en la misma fecha (14/Marzo/2020) también por la DGE en la url
 https://ncov.sinave.gob.mx/mapa.aspx
 
-**CDT**: se refiere al Comunicado Técnico Diario publicado en la misma fecha por la DGE en la url
+**CTD**: se refiere al Comunicado Técnico Diario publicado en la misma fecha por la DGE en la url
 https://www.gob.mx/salud/documentos/coronavirus-covid-19-comunicado-tecnico-diario-238449 
 
 ### Observaciones 
-El número total de casos positivos, casos sospechosos, y defunciones, coinciden para las tres fuentes (Base de datos, mapa y CDT) con las siguientes cantidades totales:
+El número total de casos positivos, casos sospechosos, y defunciones, coinciden para las tres fuentes (Base de datos, mapa y CTD) con las siguientes cantidades totales:
 
 * Confirmados: 5,399
 * Sospechosos: 10,792
 * Defunciones: 406
 
-El mapa, CDT, y la base de datos coinciden también en las cantidades de defunciones por entidad federativa.
+El mapa, CTD, y la base de datos coinciden también en las cantidades de defunciones por entidad federativa.
 
-El mapa y la base de datos coinciden en las cantidades de casos confirmados y casos sospechosos por entidad federativa. El CDT no incluye casos confirmados o sospechosos de manera desagregada por entidad federativa.
+El mapa y la base de datos coinciden en las cantidades de casos confirmados y casos sospechosos por entidad federativa. El CTD no incluye casos confirmados o sospechosos de manera desagregada por entidad federativa.
 
 ### Posibles Errores
 
-El mapa y el CDT coinciden en el número total de casos negativos hasta la fecha en cuestión: 
+El mapa y el CTD coinciden en el número total de casos negativos hasta la fecha en cuestión: 
 _**23,900**_
 
 La base de datos, sin embargo, contiene **_25,402_** casos negativos. 
