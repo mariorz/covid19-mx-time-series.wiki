@@ -1,7 +1,3 @@
-### Actualización
-La discrepancia en el número de negativos descrita en la sección "Posibles Errores" ha sido corregida en la base de datos publicada el 20 de Marzo.
-
-
 ### Referencias
 
 **Base de datos**: el archivo CSV publicado el 14/Marzo/2020 por la DGE en la url
